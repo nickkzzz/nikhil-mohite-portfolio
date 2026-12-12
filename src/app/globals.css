@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ember: #d5360c;
+  --ivory: #e6d5bd;
+  --obsidian: #101010;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (pointer: fine) {
+  *,
+  html,
+  body,
+  a,
+  button,
+  [role="button"] {
+    cursor: none !important;
+  }
+}
+
+html {
+  background-color: #101010;
+  color: #e6d5bd;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #101010;
+  color: #e6d5bd;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #d5360c;
+  color: #e6d5bd;
+}
+
+/* Editorial Ivory Glow with subtle Burnt Orange warmth */
+.ivory-glow {
+  color: #e6d5bd;
+  text-shadow:
+    0 0 32px rgba(230, 213, 189, 0.24),
+    0 0 70px rgba(213, 54, 12, 0.16);
+}
+
+/* Subtle architectural blueprint grid */
+.architectural-grid {
+  background-size: 56px 56px;
+  background-image:
+    linear-gradient(to right, rgba(230, 213, 189, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(230, 213, 189, 0.04) 1px, transparent 1px);
+}
+
+/* Subtle film grain overlay for editorial richness */
+.grain-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.03;
+  background-image: radial-gradient(rgba(230, 213, 189, 0.85) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #101010;
+}
+::-webkit-scrollbar-thumb {
+  background: #d5360c;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e6d5bd;
+}
